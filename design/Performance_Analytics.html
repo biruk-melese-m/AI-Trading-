@@ -1,0 +1,397 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance Analytics — ICT Trading Intelligence</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7ca5d64068387949===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1E',
+        'light-on-primary-container': '#E4E1E6',
+        'light-secondary': '#5F5E5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E1E3',
+        'light-on-secondary-container': '#1C1B1D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F7F7',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DDD9D9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F2F2',
+        'light-surface-container': '#EEECED',
+        'light-surface-container-high': '#E6E4E5',
+        'light-surface-container-highest': '#DFDDDE',
+        'light-on-surface': '#1C1B1C',
+        'light-surface-variant': '#E4E1E7',
+        'light-on-surface-variant': '#525156',
+        'light-outline': '#77767B',
+        'light-outline-variant': '#D4D2D6',
+        'light-inverse-surface': '#1C1B1C',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-bullish': '#15803D',
+        'light-bullish-container': '#DCFCE7',
+        'light-on-bullish-container': '#14532D',
+        'light-bearish': '#B91C1C',
+        'light-bearish-container': '#FEE2E2',
+        'light-on-bearish-container': '#7F1D1D',
+        'light-warning': '#B45309',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#78350F',
+        'dark-primary': '#F4F0F4',
+        'dark-on-primary': '#18181B',
+        'dark-primary-container': '#27272A',
+        'dark-on-primary-container': '#E4E1E6',
+        'dark-secondary': '#A1A1AA',
+        'dark-on-secondary': '#18181B',
+        'dark-secondary-container': '#27272A',
+        'dark-on-secondary-container': '#E4E1E6',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FECACA',
+        'dark-background': '#111113',
+        'dark-on-background': '#F4F4F5',
+        'dark-surface': '#161618',
+        'dark-surface-dim': '#0E0E10',
+        'dark-surface-bright': '#27272A',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#18181B',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#27272C',
+        'dark-surface-container-highest': '#303036',
+        'dark-on-surface': '#F4F4F5',
+        'dark-surface-variant': '#27272A',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#2E2E34',
+        'dark-inverse-surface': '#F4F4F5',
+        'dark-inverse-on-surface': '#18181B',
+        'dark-bullish': '#4ADE80',
+        'dark-bullish-container': '#14532D',
+        'dark-on-bullish-container': '#BBF7D0',
+        'dark-bearish': '#F87171',
+        'dark-bearish-container': '#7F1D1D',
+        'dark-on-bearish-container': '#FECACA',
+        'dark-warning': '#FBBF24',
+        'dark-warning-container': '#78350F',
+        'dark-on-warning-container': '#FDE68A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '500' }],
+        'body-lg': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <div id="sidebar-backdrop" onclick="toggleMobileSidebar(false)" hidden class="fixed inset-0 z-30 bg-light-background/80 dark:bg-dark-background/80 lg:hidden"></div>
+
+    <!-- Shared Left Sidebar -->
+    <aside id="app-sidebar" class="fixed lg:sticky top-0 left-0 z-40 min-h-screen w-64 shrink-0 flex flex-col justify-between border-r border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter">
+      <div class="flex flex-col">
+        <div class="h-[56px] px-gutter-md flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm overflow-hidden">
+            <span class="w-7 h-7 shrink-0 rounded-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex items-center justify-center font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-sm">ICT</span>
+            <span class="sidebar-label font-title text-title-md text-light-on-surface dark:text-dark-on-surface whitespace-nowrap" data-design-text-token="title-md">ICT Intelligence</span>
+          </a>
+          <button type="button" onclick="toggleMobileSidebar(false)" aria-label="Close navigation" class="lg:hidden p-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="Primary" class="p-gutter-sm flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" title="Dashboard" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="../market-analysis/MarketAnalysis.html" title="Market Analysis" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">candlestick_chart</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">Market Analysis</span>
+          </a>
+          <a href="../analysis-history/AnalysisHistory.html" title="Analysis History" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">history</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">Analysis History</span>
+          </a>
+          <a href="../trading-journal/TradingJournal.html" title="Trading Journal" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">book_2</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">Trading Journal</span>
+          </a>
+          <a href="../performance/PerformanceAnalytics.html" aria-current="page" title="Performance" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">monitoring</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">Performance</span>
+          </a>
+          <a href="../knowledge-base/KnowledgeBase.html" title="ICT Knowledge Base" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">menu_book</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">ICT Knowledge Base</span>
+          </a>
+          <a href="../settings/Settings.html" title="Settings" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label" data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm">
+          <div class="w-8 h-8 shrink-0 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex items-center justify-center font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">MV</div>
+          <div class="sidebar-label flex flex-col overflow-hidden">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">M. Vance</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Research Desk</span>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-xs px-gutter-xs">
+          <button type="button" onclick="toggleTheme()" title="Toggle theme" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-md">
+            <span id="sidebar-theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">light_mode</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Theme</span>
+          </button>
+          <button type="button" onclick="toggleSidebarCollapse()" aria-label="Collapse sidebar" title="Collapse sidebar" class="hidden lg:inline-flex items-center justify-center p-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dock_to_right</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 min-h-[56px] px-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" onclick="toggleMobileSidebar(true)" aria-label="Open navigation" class="lg:hidden p-gutter-xs rounded border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+          <h1 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Performance Analytics</h1>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden md:flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded-sm border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">NY AM · EST</span>
+            <span class="text-light-outline-variant dark:text-dark-outline-variant">|</span>
+            <span class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">NQ1! / ES1!</span>
+          </div>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="toggleTheme()" aria-label="Toggle theme" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change">
+            <span id="header-theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">light_mode</span>
+          </button>
+          <a href="../market-analysis/MarketAnalysis.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span class="hidden sm:inline" data-design-text-token="label-lg">New Analysis</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-lg lg:p-gutter-xl max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-xl">
+        <!-- Header & Date Range Filter -->
+        <section class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Empirical Performance &amp; Expectancy</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Calculated strictly from verified manual executions in your Trading Journal (Sample Data).
+            </p>
+          </div>
+          <select class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface font-body text-body-md">
+            <option>Sep 22 – Dec 21, 2026 (90D)</option>
+            <option>Last 30 Days</option>
+            <option>Year to Date (2026)</option>
+          </select>
+        </section>
+
+        <!-- 8 Core Metrics Grid -->
+        <section class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Win Rate</span>
+            <span class="font-mono text-mono-lg tabular-nums" data-design-text-token="mono-lg">64.6%</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Profit Factor</span>
+            <span class="font-mono text-mono-lg tabular-nums" data-design-text-token="mono-lg">2.41</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Avg Winning Trade</span>
+            <span class="font-mono text-mono-lg text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-lg">+1.68R</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Avg Losing Trade</span>
+            <span class="font-mono text-mono-lg text-light-bearish dark:text-dark-bearish tabular-nums" data-design-text-token="mono-lg">-0.92R</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Expectancy</span>
+            <span class="font-mono text-mono-lg tabular-nums" data-design-text-token="mono-lg">+0.39R</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Net Profit / Loss</span>
+            <span class="font-mono text-mono-lg text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-lg">+$14,820</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Max Drawdown</span>
+            <span class="font-mono text-mono-lg text-light-bearish dark:text-dark-bearish tabular-nums" data-design-text-token="mono-lg">-3.20R</span>
+          </article>
+          <article class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Total Trades</span>
+            <span class="font-mono text-mono-lg tabular-nums" data-design-text-token="mono-lg">48</span>
+          </article>
+        </section>
+
+        <!-- Charts Row: Monthly Performance & Equity Curve -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <article class="p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-md" data-design-text-token="title-md">Monthly Performance (R-Multiple)</h3>
+            <div class="grid grid-cols-4 gap-gutter-md items-end h-44 pt-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">+3.4R</span>
+                <div class="w-10 rounded-t-sm bg-light-primary dark:bg-dark-primary" style="height: 36%"></div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pb-gutter-xs" data-design-text-token="mono-sm">Sep</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">+6.1R</span>
+                <div class="w-10 rounded-t-sm bg-light-primary dark:bg-dark-primary" style="height: 64%"></div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pb-gutter-xs" data-design-text-token="mono-sm">Oct</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-bearish dark:text-dark-bearish tabular-nums" data-design-text-token="mono-sm">-1.2R</span>
+                <div class="w-10 rounded-t-sm bg-light-bearish dark:bg-dark-bearish" style="height: 16%"></div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pb-gutter-xs" data-design-text-token="mono-sm">Nov</span>
+              </div>
+              <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">+10.2R</span>
+                <div class="w-10 rounded-t-sm bg-light-primary dark:bg-dark-primary" style="height: 92%"></div>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pb-gutter-xs" data-design-text-token="mono-sm">Dec</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Performance by Setup Type & Instrument -->
+          <article class="p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-md" data-design-text-token="title-md">Breakdown by Setup Model &amp; Instrument</h3>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between py-gutter-xs border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-body text-body-md" data-design-text-token="body-md">4H Order Block + 15M FVG</span>
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">71.4% WR · +11.2R</span>
+              </div>
+              <div class="flex items-center justify-between py-gutter-xs border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-body text-body-md" data-design-text-token="body-md">London OTE + Breaker</span>
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">62.5% WR · +5.4R</span>
+              </div>
+              <div class="flex items-center justify-between py-gutter-xs border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-body text-body-md" data-design-text-token="body-md">NY AM Judas Swing</span>
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">54.5% WR · +1.9R</span>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Top Instrument: NQ1! (26 trades)</span>
+                <span class="font-mono text-mono-sm text-light-bullish dark:text-dark-bullish tabular-nums" data-design-text-token="mono-sm">+12.8R</span>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function initTheme() {
+      try {
+        const saved = localStorage.getItem('ict_theme');
+        if (saved === 'light') document.documentElement.classList.remove('dark');
+      } catch (e) {}
+      syncThemeIcons();
+    })();
+    function syncThemeIcons() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const iconName = isDark ? 'light_mode' : 'dark_mode';
+      const hIcon = document.getElementById('header-theme-icon');
+      const sIcon = document.getElementById('sidebar-theme-icon');
+      if (hIcon) hIcon.textContent = iconName;
+      if (sIcon) sIcon.textContent = iconName;
+    }
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('ict_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      syncThemeIcons();
+    }
+    function toggleSidebarCollapse() {
+      const aside = document.getElementById('app-sidebar');
+      const labels = aside.querySelectorAll('.sidebar-label');
+      const collapsed = aside.classList.toggle('w-16');
+      aside.classList.toggle('w-64', !collapsed);
+      labels.forEach(el => el.classList.toggle('hidden', collapsed));
+    }
+    function toggleMobileSidebar(open) {
+      const aside = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      aside.classList.toggle('-translate-x-full', !open);
+      backdrop.hidden = !open;
+    }
+  </script>
+
+
+</body></html>

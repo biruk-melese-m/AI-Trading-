@@ -1,0 +1,6 @@
+{
+  "name": "ICT Trading Intelligence",
+  "description": "Top-down ICT market analysis workspace, immutable prediction archive, manual trading journal, performance analytics, and approved ICT knowledge base.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

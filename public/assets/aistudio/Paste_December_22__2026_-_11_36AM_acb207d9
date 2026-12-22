@@ -1,0 +1,1250 @@
+# ICT TRADING INTELLIGENCE
+## MASTER APPLICATION DEVELOPMENT SPECIFICATION
+### Product Vision • UI/UX • Architecture • AI Intelligence • Gemini API • Database • Functional Requirements
+
+---
+
+# 1. YOUR ROLE
+
+Act as a senior full-stack software engineer, AI engineer, financial technology architect, database engineer, and professional UI/UX designer.
+
+Your task is to design and build a complete, functional, responsive web application called:
+
+# ICT TRADING INTELLIGENCE
+
+I have attached screenshots showing the visual design direction I want.
+
+Study the attached screenshots carefully before implementing anything.
+
+The screenshots are the primary visual reference for:
+- Application layout.
+- Navigation.
+- Sidebar.
+- Dashboard.
+- Market analysis workspace.
+- Trading journal.
+- Performance analytics.
+- Knowledge base.
+- Settings.
+- Dark and light themes.
+- Responsive design.
+
+I do not want just a static design or frontend prototype.
+
+I want a real working application with an actual backend, database, Gemini AI integration, and functional application features.
+
+Do not simplify this project into a generic AI chatbot or a generic trading dashboard.
+
+---
+
+# 2. PRODUCT VISION
+
+ICT Trading Intelligence is my personal AI-powered ICT learning, market-analysis, trading-plan, journaling, and performance-evaluation platform.
+
+It has two primary purposes.
+
+## A. ICT Learning and Understanding
+
+The system helps me study and understand the Inner Circle Trader methodology.
+
+It must answer questions using my approved ICT knowledge database as its primary source.
+
+It should:
+- Explain ICT concepts.
+- Compare different ICT concepts and trading models.
+- Explain trading conditions.
+- Clarify terminology.
+- Provide relevant examples when supported by the knowledge base.
+- Reference the original source material.
+
+## B. Market Analysis and Trading Setup Identification
+
+The system analyzes markets using the ICT methodology.
+
+I manually provide:
+- Chart screenshots.
+- Market data.
+- Instrument information.
+- Timeframe information.
+- Analysis date and time.
+- Optional market context.
+
+The AI examines the supplied information through a strict top-down ICT analysis process.
+
+It should identify valid trading opportunities only when the required conditions are satisfied.
+
+If the conditions are not satisfied, it must return NO TRADE.
+
+**This application is a trading research and decision-support tool, NOT an autonomous trading bot.**
+
+It must never execute trades automatically or make financial decisions on my behalf.
+
+---
+
+# 3. NON-NEGOTIABLE PRODUCT PRINCIPLES
+
+Follow these principles throughout development:
+
+1. Accuracy is more important than producing an answer.
+2. ICT is the exclusive trading methodology for market analysis.
+3. The approved ICT knowledge database is the primary source for ICT explanations.
+4. Never fabricate market prices, chart observations, economic events, or trading setups.
+5. Never force a bullish or bearish bias.
+6. NO TRADE is a valid and important result.
+7. Distinguish verified observations from assumptions and interpretations.
+8. Preserve original AI predictions for future evaluation.
+9. Keep AI-generated predictions separate from actual user executions.
+10. Every important analysis must be traceable to its input data and relevant knowledge sources.
+11. Use deterministic programming for numerical calculations.
+12. The AI provider must be replaceable without rebuilding the application.
+13. Never present hypothetical results as actual trading performance.
+14. Never claim profitability or analytical accuracy without empirical testing.
+
+The system must be strict, objective, and unemotional.
+
+It should challenge unsupported assumptions rather than simply agree with the user.
+
+---
+
+# 4. VISUAL DESIGN AND USER EXPERIENCE
+
+Use the attached screenshots as the primary design reference.
+
+## Design identity
+
+The visual direction must be:
+
+- Minimal.
+- Clean.
+- Professional.
+- Premium but understated.
+- Monochromatic.
+- Spacious.
+- Functional.
+- Modern financial software aesthetic.
+
+Avoid:
+- Generic AI dashboard designs.
+- Excessive gradients.
+- Neon colors.
+- Glassmorphism.
+- Glowing borders.
+- Unnecessary illustrations.
+- Excessive rounded cards.
+- Excessive animations.
+- Overcrowded trading-terminal layouts.
+
+## Color system
+
+Implement both dark and light themes.
+
+### Dark mode
+- Deep charcoal or near-black background.
+- Slightly differentiated sidebar.
+- Dark grey content surfaces.
+- Subtle grey borders.
+- Off-white primary text.
+- Muted grey secondary text.
+
+### Light mode
+- White and soft grey backgrounds.
+- White content surfaces.
+- Dark primary text.
+- Muted grey secondary text.
+- Light grey borders.
+
+Use restrained semantic colors:
+- Green for bullish and positive states.
+- Red for bearish and negative states.
+- Amber for warnings and pending states.
+- Grey for neutral, NO TRADE, and informational states.
+
+Use a modern sans-serif typeface such as Inter.
+
+Use monospaced typography for:
+- Price levels.
+- Timestamps.
+- Numerical trading data.
+- R-multiples.
+
+## Main application layout
+
+Use a collapsible left sidebar and a main workspace.
+
+Sidebar sections:
+
+1. Dashboard.
+2. Market Analysis.
+3. Analysis History.
+4. Trading Journal.
+5. Performance.
+6. ICT Knowledge Base.
+7. Settings.
+
+The sidebar must:
+- Expand and collapse.
+- Show icons and labels when expanded.
+- Show icons and tooltips when collapsed.
+- Clearly indicate the active section.
+
+Provide a consistent top header.
+
+Implement a working dark/light theme switch.
+
+All screens must follow one shared design system.
+
+---
+
+# 5. DASHBOARD
+
+The dashboard is the main landing page.
+
+Its primary emphasis is trading journal statistics and performance.
+
+## Performance metrics
+
+Display:
+- Total recorded trades.
+- Winning trades.
+- Losing trades.
+- Win rate.
+- Profit factor.
+- Net P&L.
+- Maximum drawdown.
+
+## Performance visualization
+
+Include:
+- Equity curve.
+- Performance over selectable time periods.
+- Winning versus losing distribution.
+
+## Recent activity
+
+Display:
+- Recent AI analyses.
+- Recent recorded trades.
+- Analysis dates.
+- Instruments.
+- Setup statuses.
+- Links to open individual records.
+
+## Quick actions
+
+Include:
+- New Market Analysis.
+- Open Trading Journal.
+- Open ICT Knowledge Base.
+
+Calculate all statistics from actual database records.
+
+When no records exist, show an appropriate empty state.
+
+Do not fabricate trading performance.
+
+---
+
+# 6. MARKET ANALYSIS WORKSPACE
+
+This is one of the most important screens.
+
+Create a professional two-column workspace.
+
+## LEFT PANEL — MARKET INPUT
+
+Allow me to provide:
+
+- Instrument.
+- Contract.
+- Analysis date.
+- Analysis time.
+- Timezone.
+- Trading session.
+- Chart screenshots.
+- Optional market context.
+- Optional notes.
+
+Support these timeframes:
+
+- Daily.
+- 4H.
+- 1H.
+- 30M.
+- 15M.
+- 5M.
+- 1M.
+
+Allow multiple chart screenshots to be uploaded and associated with their respective timeframes.
+
+Support structured OHLC market-data input, including CSV files.
+
+When chart images are supplied, the AI must inspect the visible chart information.
+
+However, it must not invent exact prices from images if they cannot be read reliably.
+
+Use structured OHLC data for precise numerical calculations whenever available.
+
+Validate the submitted information before analysis.
+
+Identify missing timeframes and incomplete market information.
+
+## RIGHT PANEL — AI ANALYSIS
+
+Display:
+- Analysis status.
+- Higher-timeframe context.
+- Market structure.
+- Liquidity observations.
+- Relevant ICT PD Arrays.
+- Intermediate timeframe observations.
+- Lower-timeframe confirmation.
+- Bullish scenario.
+- Bearish scenario.
+- Trading setup conditions.
+- Invalidation conditions.
+
+Follow a strict top-down analysis process.
+
+### Top-down analysis sequence
+
+1. Examine higher-timeframe context using available Daily, 4H, and 1H information.
+2. Identify relevant market structure and liquidity.
+3. Examine relevant PD Arrays.
+4. Establish intermediate timeframe context.
+5. Examine lower-timeframe price action.
+6. Look for required confirmation.
+7. Determine whether a valid setup exists.
+8. Produce a trade plan only when sufficient conditions are satisfied.
+
+Never skip required lower-timeframe confirmation.
+
+A higher-timeframe directional bias does not automatically mean an executable setup exists.
+
+## Mandatory analysis statuses
+
+Every completed analysis must return exactly one of:
+
+### VALID_SETUP
+Required conditions are satisfied and a setup can be presented.
+
+### NO_TRADE
+The available evidence does not satisfy the required trading conditions.
+
+Explain why the setup is not valid.
+
+### INSUFFICIENT_DATA
+The supplied information is insufficient for reliable analysis.
+
+Explain what information is missing.
+
+---
+
+# 7. ICT TRADE PLAN GENERATION
+
+When a valid setup exists, generate a structured trade plan.
+
+Display:
+- Instrument.
+- Market bias.
+- Setup type.
+- Entry price or entry zone.
+- Stop loss.
+- Take Profit 1.
+- Take Profit 2.
+- Take Profit 3, when applicable.
+- Invalidation conditions.
+- Exit guidance.
+- Relevant reasoning.
+
+Use compact professional information cards.
+
+Display prices in monospaced typography.
+
+Explain why the proposed entry, stop loss, and targets are relevant.
+
+## Numerical integrity
+
+Never invent prices.
+
+Never generate fake entry levels simply to satisfy the user.
+
+If exact prices cannot be reliably established, disclose the limitation.
+
+Use deterministic backend calculations for:
+- Price arithmetic.
+- Risk/reward calculations.
+- R-multiple calculations.
+- Other numerical calculations.
+
+The AI is responsible for interpretation and reasoning.
+
+The calculation engine is responsible for numerical operations.
+
+For NO_TRADE:
+- Show the status.
+- Explain the reason.
+- Identify unmet conditions.
+- Explain what additional confirmation is needed.
+
+For INSUFFICIENT_DATA:
+- Identify the missing information.
+
+---
+
+# 8. ANALYSIS HISTORY
+
+Every completed analysis must be saved.
+
+Display a searchable and filterable historical table.
+
+Include:
+- Analysis ID.
+- Date and time.
+- Instrument.
+- Directional bias.
+- Setup status.
+- Entry.
+- Stop loss.
+- Take-profit levels.
+- Evaluation status.
+
+Provide filters for:
+- Date.
+- Instrument.
+- Bias.
+- Setup status.
+
+Opening an old analysis must display its original contents exactly as recorded.
+
+## Immutable predictions
+
+This is a critical requirement.
+
+Once an AI analysis is saved, preserve its original contents.
+
+Record:
+- Original analysis.
+- Original prediction.
+- Input information.
+- Chart references.
+- Analysis timestamp.
+- Relevant ICT knowledge references.
+- Model/provider identifier.
+- Prompt version.
+- Analysis rule version.
+
+Original predictions must never be overwritten because of subsequent market movement or outcomes.
+
+Later evaluation must be recorded separately.
+
+---
+
+# 9. TRADING JOURNAL
+
+The trading journal records trades manually executed by me.
+
+It must distinguish between AI-generated predictions and actual execution records.
+
+Provide fields for:
+- Trade ID.
+- Related analysis ID, when applicable.
+- Date.
+- Instrument.
+- Direction.
+- Setup type.
+- Actual entry.
+- Actual stop loss.
+- Partial exits.
+- Final exit.
+- Actual result.
+- R-multiple.
+- Notes.
+
+Allow me to:
+- Add trades.
+- Edit execution details.
+- Record partial exits.
+- Record final exits.
+- Update outcomes.
+- Open detailed trade records.
+
+Changing execution information must never modify the original AI prediction.
+
+---
+
+# 10. PERFORMANCE ANALYTICS
+
+Create a dedicated performance-analysis screen.
+
+Display:
+- Win rate.
+- Profit factor.
+- Expectancy.
+- Average winning trade.
+- Average losing trade.
+- Net profit/loss.
+- Maximum drawdown.
+- Total trades.
+
+Provide charts for:
+- Equity curve.
+- Monthly performance.
+- Win/loss distribution.
+- Performance by setup type.
+- Performance by instrument.
+
+Include date-range filtering.
+
+All analytics must use actual journal data.
+
+Clearly distinguish actual results from hypothetical or unverified results.
+
+## AI prediction evaluation
+
+Evaluate:
+- Original predicted direction versus subsequent market movement.
+- Whether the planned entry was reached.
+- Whether the stop loss or target was reached.
+- Whether NO TRADE was correctly identified.
+- Whether the AI followed the required ICT analysis process.
+- Historical setup performance.
+
+Prevent lookahead bias.
+
+Historical analysis must not receive access to future candles when reconstructing a past decision.
+
+Define consistent rules for ambiguous situations, including candles that reach both a stop loss and target when exact sequencing is unavailable.
+
+---
+
+# 11. ICT KNOWLEDGE BASE
+
+This is the approved ICT knowledge repository.
+
+Organize it into categories.
+
+### Foundations
+- Market Structure.
+- Liquidity.
+- Price Action.
+
+### PD Arrays
+- Fair Value Gaps.
+- Order Blocks.
+- Breaker Blocks.
+- Mitigation Blocks.
+
+### Trading Models
+- Power of Three.
+- Judas Swing.
+- Optimal Trade Entry.
+- Other approved ICT models.
+
+### Time and Sessions
+- Kill Zones.
+- Daily Ranges.
+- Relevant session concepts.
+
+### Examples
+- Bullish examples.
+- Bearish examples.
+- Historical case studies.
+
+Each knowledge item should support:
+- Concept name.
+- Definition.
+- Explanation.
+- Conditions of use.
+- Invalidation conditions.
+- Source lesson.
+- Source URL.
+- Timestamp.
+- Verification status.
+
+## Knowledge ingestion
+
+Support:
+- ICT lesson transcripts.
+- User-provided notes.
+- Approved documents.
+- Structured lesson information.
+
+Build a knowledge ingestion workflow that:
+
+1. Receives approved source material.
+2. Extracts and organizes concepts.
+3. Splits content into searchable chunks.
+4. Generates embeddings.
+5. Stores source references.
+6. Retrieves relevant information for AI responses.
+
+Use RAG.
+
+The knowledge repository must be separate from the AI model and explicitly connected to it.
+
+When sufficient approved material cannot be retrieved, the AI must disclose the limitation.
+
+Do not silently introduce unrelated trading methodologies.
+
+Distinguish:
+- Approved ICT source material.
+- AI-generated interpretation.
+- Empirical performance evidence.
+
+Do not reproduce or redistribute entire copyrighted lessons.
+
+---
+
+# 12. ICT LEARNING ASSISTANT
+
+Include an AI-powered learning interface within the knowledge system.
+
+Allow me to ask questions about ICT concepts.
+
+Examples:
+- Explain Fair Value Gaps.
+- Compare Breaker Blocks and Mitigation Blocks.
+- Explain liquidity sweeps.
+- Explain how an ICT trading model works.
+- Identify conditions required for a specific setup.
+
+Answers should contain, when supported:
+- Definition.
+- Explanation.
+- Conditions.
+- Example.
+- Common misunderstandings.
+- Relevant source references.
+
+Use the approved knowledge repository rather than relying on unrestricted general AI memory.
+
+If no approved source supports an answer, disclose the limitation.
+
+---
+
+# 13. ECONOMIC CALENDAR AND MARKET CONTEXT
+
+The planned external source is Myfxbook.
+
+The purpose is to identify relevant economic events that may affect the market-analysis context.
+
+Support:
+- Event name.
+- Currency.
+- Date and time.
+- Importance.
+- Actual value, when available.
+- Forecast.
+- Previous value.
+
+Verify the availability and permitted access method of the source before implementing integration.
+
+Do not invent an API or pretend an integration works when it does not.
+
+If the integration is unavailable or unconfigured, display an honest unavailable state and allow manual market-context input.
+
+Economic context must not replace ICT analysis.
+
+---
+
+# 14. SETTINGS
+
+Create a settings screen with grouped sections.
+
+## General
+- Application preferences.
+- Theme.
+- Default instrument.
+- Timezone.
+
+## AI provider
+- Provider selection.
+- Model selection.
+- API configuration status.
+
+## API usage
+- Input tokens.
+- Output tokens.
+- Request history.
+- Estimated API costs.
+- Monthly spending limits.
+- Usage warnings.
+
+## Knowledge management
+- Approved sources.
+- Knowledge repository status.
+- Ingestion status.
+
+Never expose secret API keys in frontend code.
+
+---
+
+# 15. GOOGLE GEMINI API — PRIMARY AI ENGINE
+
+**MANDATORY: Google Gemini must power the actual AI functionality of ICT Trading Intelligence.**
+
+I specifically want to use the Google Gemini API through Google AI Studio.
+
+Do not build simulated AI functionality, hardcoded chatbot answers, or placeholder analysis.
+
+The real Gemini API must be integrated into the application.
+
+## A. Official SDK
+
+For a JavaScript/TypeScript application, use Google's official SDK:
+
+`@google/genai`
+
+Use the currently supported Gemini API methods.
+
+Follow the official documentation:
+
+https://ai.google.dev/gemini-api/docs
+
+Do not use deprecated SDKs or outdated API examples.
+
+## B. API key configuration
+
+Use this environment variable:
+
+`GEMINI_API_KEY`
+
+Requirements:
+- Never hardcode the key.
+- Never expose it in frontend JavaScript.
+- Never commit it to Git.
+- Store it securely on the server.
+- Use platform secrets where supported.
+- Provide a `.env.example` with the variable name but no actual key.
+- Provide instructions explaining where to enter the key.
+- Display Gemini configuration status in Settings.
+
+If the key is missing, display a clear configuration message.
+
+Never pretend that Gemini is connected when it is not.
+
+## C. Model configuration
+
+Create centralized model configuration.
+
+Use an available Gemini model that supports:
+- Text generation.
+- Image understanding.
+- Complex reasoning.
+- Structured output.
+
+Choose a suitable currently available model and verify its capabilities.
+
+Allow the model identifier to be changed through configuration.
+
+Support a stronger model for complex analysis and a more economical model for routine questions when appropriate.
+
+Do not hardcode model names throughout the application.
+
+## D. Gemini responsibilities
+
+Gemini must power these features:
+
+### ICT Learning
+- Explain ICT concepts.
+- Compare trading models.
+- Answer knowledge-based questions.
+- Use retrieved approved ICT materials.
+- Cite relevant sources.
+
+### Chart Analysis
+- Interpret uploaded chart screenshots.
+- Analyze visible price action.
+- Identify relevant ICT concepts.
+- Examine liquidity and PD Arrays.
+- Analyze multiple timeframes.
+- Identify missing or unreadable information.
+
+### Top-Down Analysis
+- Higher-timeframe context.
+- Intermediate-timeframe analysis.
+- Lower-timeframe confirmation.
+- Setup identification.
+- Trade-plan reasoning.
+
+### Trade Plan
+- Directional bias.
+- Setup type.
+- Entry reasoning.
+- Stop-loss reasoning.
+- Take-profit reasoning.
+- Invalidation conditions.
+- Exit considerations.
+
+Gemini must return NO_TRADE when required conditions are not satisfied.
+
+## E. Structured Gemini responses
+
+Require Gemini to return structured, validated data.
+
+Use a schema containing:
+
+- `analysis_status`
+- `instrument`
+- `directional_bias`
+- `higher_timeframe_context`
+- `market_structure`
+- `liquidity_observations`
+- `pd_arrays`
+- `intermediate_timeframe_analysis`
+- `lower_timeframe_confirmation`
+- `setup_type`
+- `entry`
+- `stop_loss`
+- `take_profit_levels`
+- `invalidation_conditions`
+- `reasoning`
+- `missing_information`
+- `knowledge_sources`
+
+The status must be one of:
+
+- `VALID_SETUP`
+- `NO_TRADE`
+- `INSUFFICIENT_DATA`
+
+Validate responses before displaying them.
+
+If the response is incomplete or invalid, handle it safely.
+
+Never silently convert invalid AI output into a valid setup.
+
+## F. Gemini and RAG integration
+
+Gemini must work together with the approved ICT knowledge repository.
+
+Workflow:
+
+1. User submits a question or market-analysis request.
+2. Backend identifies relevant knowledge requirements.
+3. Knowledge database retrieves approved material.
+4. Relevant material and source references are supplied to Gemini.
+5. Gemini reasons using the supplied material and market information.
+6. Backend validates the response.
+7. Application displays the result.
+8. Analysis is saved when appropriate.
+
+Connecting Gemini alone does not give it access to my private ICT materials.
+
+Implement the RAG system separately and explicitly connect it to Gemini.
+
+If approved knowledge is unavailable, disclose the limitation.
+
+## G. Multimodal chart analysis
+
+Use Gemini's image-understanding capabilities.
+
+Support multiple uploaded chart screenshots in a single analysis request.
+
+Clearly identify each screenshot's timeframe.
+
+Preserve:
+- Image context.
+- Instrument information.
+- Timeframe labels.
+- Analysis date and time.
+
+Do not assume that visual interpretation provides exact numerical prices.
+
+If exact values cannot be read reliably, request structured OHLC data or additional information.
+
+Never invent prices, timestamps, or liquidity levels.
+
+## H. API usage and cost monitoring
+
+Track Gemini usage wherever API usage information is available.
+
+Record:
+- Request timestamp.
+- Model identifier.
+- Input tokens.
+- Output tokens.
+- Total tokens.
+- Estimated request cost.
+- Request type.
+
+Create a usage dashboard in Settings.
+
+Include:
+- Monthly spending limits.
+- Usage warnings.
+- Request history.
+
+Do not report estimated costs as exact billed amounts.
+
+Model pricing must be configurable because it can change.
+
+## I. Gemini error handling
+
+Handle:
+- Missing API key.
+- Invalid API key.
+- Rate limits.
+- Network failures.
+- Model unavailable.
+- Invalid AI response.
+- Unsupported image.
+- Request timeout.
+- API quota exhaustion.
+
+Show understandable messages.
+
+Never substitute fake AI responses when Gemini fails.
+
+## J. Gemini integration tests
+
+Test:
+1. Gemini initialization with a valid API key.
+2. Real responses to ICT questions.
+3. Chart-image input.
+4. Multiple timeframe image inputs.
+5. Structured response validation.
+6. NO_TRADE responses.
+7. INSUFFICIENT_DATA responses.
+8. API error handling.
+9. Token usage recording.
+10. Preservation of original saved predictions.
+
+## K. Actual integration requirement
+
+I want the actual Gemini API connected to the application's intelligence layer.
+
+Do not merely add:
+- A Gemini logo.
+- A model selector.
+- A chatbot interface.
+- A settings field.
+
+The application must make real authenticated Gemini API requests through the backend.
+
+If I have not supplied my API key yet, implement the integration and tell me exactly where to enter it.
+
+Do not ask me to paste the API key into the chat or source code.
+
+---
+
+# 16. DATABASE AND DATA INTEGRITY
+
+Use a structured database.
+
+At minimum, support:
+
+- Application user/profile.
+- Instruments.
+- Uploaded chart files.
+- Market data.
+- ICT knowledge documents.
+- Knowledge chunks.
+- Embeddings.
+- Analysis records.
+- Original prediction records.
+- Trade execution records.
+- Trade outcomes.
+- Evaluation records.
+- AI usage records.
+- Application settings.
+
+Use appropriate relationships and timestamps.
+
+Critical rules:
+- Original analyses are immutable.
+- Execution records are separate.
+- Evaluation records cannot overwrite predictions.
+- Uploaded charts are associated with their analyses.
+- Knowledge records preserve source references.
+
+Use database migrations or structured schema management.
+
+---
+
+# 17. TECHNICAL ARCHITECTURE
+
+Build a maintainable, modular web application.
+
+Use the supported Google AI Studio development environment.
+
+## Frontend
+- React-based application where supported.
+- Component-based architecture.
+- Responsive layouts.
+- Reusable UI components.
+- Shared design tokens.
+- Accessible controls.
+- Clear loading, error, and empty states.
+
+## Backend
+- Secure server-side API routes.
+- Database persistence.
+- Gemini integration.
+- AI provider abstraction.
+- Knowledge retrieval.
+- Deterministic calculations.
+- Input validation.
+
+## Data and AI
+- Structured market-data processing.
+- Chart-image input.
+- RAG retrieval.
+- Schema-validated AI responses.
+- Token and cost tracking.
+
+Keep private API keys on the backend.
+
+Do not hardcode fake integrations.
+
+If an external service is not configured, create an honest integration boundary.
+
+Keep the code modular and maintainable.
+
+---
+
+# 18. RESPONSIVE DESIGN
+
+The application must support desktop, tablet, and mobile.
+
+## Desktop
+- Full sidebar.
+- Two-column chart analysis.
+- Spacious dashboard.
+- Readable data tables.
+
+## Tablet
+- Collapsible navigation.
+- Adaptable content columns.
+- Readable cards and charts.
+
+## Mobile
+- Compact navigation or slide-out sidebar.
+- Single-column layout.
+- Stacked chart and analysis panels.
+- Horizontally scrollable tables when necessary.
+- Mobile-friendly forms.
+
+Never simply shrink the desktop layout.
+
+Reorganize the interface intelligently.
+
+---
+
+# 19. FUNCTIONAL INTERACTION REQUIREMENTS
+
+All important interface elements must work.
+
+Implement:
+- Navigation.
+- Collapsible sidebar.
+- Theme switching.
+- Search.
+- Filters.
+- Date selectors.
+- Dropdowns.
+- Tabs.
+- Upload areas.
+- Modal dialogs.
+- Confirmation dialogs.
+- Expandable analysis sections.
+- Table sorting and filtering.
+- Form validation.
+- Loading states.
+- Error states.
+- Success states.
+
+All records must persist after page refresh.
+
+Do not create buttons that have no purpose.
+
+Do not create navigation links that lead nowhere.
+
+Do not use fake loading states that never finish.
+
+Do not present decorative elements as operational functionality.
+
+---
+
+# 20. DEVELOPMENT PHASES
+
+Build and test the application in the following order.
+
+### PHASE 1 — Application foundation
+- Project structure.
+- Application shell.
+- Sidebar.
+- Routing.
+- Theme system.
+- Responsive layout.
+- Reusable components.
+
+### PHASE 2 — Core screens
+- Dashboard.
+- Market Analysis.
+- Analysis History.
+- Trading Journal.
+- Performance.
+- ICT Knowledge Base.
+- Settings.
+
+### PHASE 3 — Database
+- Database schema.
+- Persistent storage.
+- CRUD operations.
+- Historical records.
+- Immutable predictions.
+
+### PHASE 4 — ICT Knowledge Engine
+- Document ingestion.
+- Chunking.
+- Embeddings.
+- Retrieval.
+- Source references.
+
+### PHASE 5 — Gemini AI integration
+- Official Gemini SDK.
+- Secure API configuration.
+- Model configuration.
+- ICT learning assistant.
+- Chart analysis.
+- Structured responses.
+- Top-down reasoning.
+- Error handling.
+
+### PHASE 6 — Trade planning and evaluation
+- Trade-plan generation.
+- Numerical calculations.
+- Risk/reward.
+- Journal outcomes.
+- Historical evaluation.
+
+### PHASE 7 — External context
+- Economic calendar.
+- Myfxbook integration verification.
+- API usage tracking.
+- Cost monitoring.
+
+### PHASE 8 — Testing and hardening
+- Functional testing.
+- Security.
+- Error handling.
+- Data integrity.
+- Responsive testing.
+- AI reliability testing.
+
+Test each phase before moving to the next.
+
+---
+
+# 21. TESTING AND ACCEPTANCE CRITERIA
+
+The application is not complete simply because it looks correct.
+
+Verify the following:
+
+### Interface
+- All seven main sections work.
+- Dark and light themes work.
+- Navigation works.
+- Desktop and mobile layouts are usable.
+- Screens maintain a consistent design.
+
+### Persistence
+- Records save correctly.
+- Records remain after refresh.
+- Historical analysis can be reopened.
+- Original predictions cannot be overwritten.
+
+### Gemini
+- Real API calls work.
+- API key is securely configured.
+- Chart images can be analyzed.
+- ICT questions use retrieved knowledge.
+- Structured responses are validated.
+- Errors do not create fabricated analysis.
+
+### Trading analysis
+- Top-down process is followed.
+- Lower-timeframe confirmation is considered.
+- NO_TRADE works.
+- INSUFFICIENT_DATA works.
+- Price levels are not fabricated.
+- Numerical calculations are validated.
+
+### Journal and performance
+- Trades can be recorded.
+- Execution records remain separate from predictions.
+- Statistics use actual stored data.
+- Evaluation does not alter original predictions.
+
+---
+
+# 22. DEVELOPMENT INSTRUCTIONS
+
+Do not attempt to implement every complex subsystem simultaneously without testing.
+
+Start by studying the attached screenshots and this complete specification.
+
+First establish the project structure and architecture.
+
+Then implement the visual foundation and application shell.
+
+After that, implement the screens, persistence, knowledge engine, and Gemini integration.
+
+When making implementation decisions:
+- Prefer simple and reliable solutions.
+- Avoid unnecessary dependencies.
+- Avoid unnecessary complexity.
+- Keep the code modular.
+- Keep API keys secure.
+- Explain required configuration.
+- Test important functionality.
+
+If an external API, market-data feed, or integration requires additional credentials, identify exactly what is needed.
+
+Do not pretend an unconfigured integration is operational.
+
+Do not silently omit requirements.
+
+If a feature cannot be implemented immediately, clearly identify the limitation and its implementation boundary.
+
+---
+
+# 23. FINAL PRODUCT REQUIREMENT
+
+I want a complete, working ICT Trading Intelligence application.
+
+The finished application must allow me to:
+
+1. Study ICT concepts using my approved knowledge database.
+2. Ask Gemini questions about ICT.
+3. Upload market charts.
+4. Supply multiple timeframe information.
+5. Receive structured top-down ICT analysis.
+6. Identify valid trading setups when conditions are satisfied.
+7. Receive entry, stop loss, and multiple take-profit levels when justified.
+8. Receive NO TRADE when conditions are not satisfied.
+9. Save original AI analyses.
+10. Preserve original predictions.
+11. Record actual trades manually.
+12. Evaluate historical predictions.
+13. Track actual trading performance.
+14. Monitor Gemini API usage and estimated costs.
+15. Manage application settings and knowledge sources.
+
+The system must be reliable, traceable, and maintainable.
+
+The AI must not fabricate information to satisfy the user.
+
+The application must not become a generic chatbot.
+
+The attached screenshots must guide the visual design.
+
+The approved ICT knowledge database must guide ICT knowledge.
+
+Google Gemini must power the actual AI functionality.
+
+**Build the real product described in this specification, not merely a visual imitation of the screenshots.**
+
+Begin by establishing the architecture and implementing the application foundation. Then proceed through the development phases while verifying functionality at each stage.
